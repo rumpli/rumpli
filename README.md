@@ -141,6 +141,7 @@ Here are some ideas to get you started:
 ---
 
 <!--START_SECTION:badges-->
+<a href="https://www.credly.com/badges/ba9e53f9-653b-454c-bb57-f13183a53fac" title="Golden Kubestronaut"><img src="https://images.credly.com/size/80x80/images/1dba0197-1013-4f23-8918-9479f77172d6/blob" alt="Golden Kubestronaut" width="80" height="80"></a>
 <a href="https://www.credly.com/badges/238c1f11-10db-47f6-b738-3a6b7824ec31" title="Kubestronaut"><img src="https://images.credly.com/size/80x80/images/cd6c6449-6814-4613-a2d3-13cf4ac5be4f/image.png" alt="Kubestronaut" width="80" height="80"></a>
 <a href="https://www.credly.com/badges/4d7685fa-f860-4743-b379-a454ca47d53a" title="CKS: Certified Kubernetes Security Specialist"><img src="https://images.credly.com/size/80x80/images/9945dfcb-1cca-4529-85e6-db1be3782210/kubernetes-security-specialist-logo2.png" alt="CKS: Certified Kubernetes Security Specialist" width="80" height="80"></a>
 <a href="https://www.credly.com/badges/8ecf6a2d-416d-4ff9-9461-616b6734abd6" title="CKA: Certified Kubernetes Administrator"><img src="https://images.credly.com/size/80x80/images/8b8ed108-e77d-4396-ac59-2504583b9d54/cka_from_cncfsite__281_29.png" alt="CKA: Certified Kubernetes Administrator" width="80" height="80"></a>
